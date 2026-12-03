@@ -1,0 +1,11 @@
+{
+  "name": "ragnalizer",
+  "private": true,
+  "description": "Coleta passiva e análise de builds do RagnaIdle (somente leitura).",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test scripts/test/*.test.cjs",
+    "normalize": "node scripts/normalize.cjs"
+  },
+  "engines": { "node": ">=20" }
+}
